@@ -1,0 +1,16 @@
+name: deploy-app
+on:
+        push:
+                branches:
+                        - main
+        pull_request:
+                branches:
+                        - main
+jobs:
+        job: dep
+        runs-on: ubuntu-latest
+        steps:
+                - name: printing
+                  run: echo "Deploying app..."
+
+
