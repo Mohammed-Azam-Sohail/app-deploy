@@ -8,9 +8,9 @@ on:
                         - main
 jobs:
         job:
-        runs-on: ubuntu-latest
-        steps:
-                - name: printing
-                  run: echo "Deploying app..."
+                runs-on: ubuntu-latest
+                steps:
+                        - name: printing
+                          run: echo "Deploying app..."
 
 
