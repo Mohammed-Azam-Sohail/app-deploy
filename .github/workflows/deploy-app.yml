@@ -7,7 +7,7 @@ on:
                 branches:
                         - main
 jobs:
-        job: dep
+        job:
         runs-on: ubuntu-latest
         steps:
                 - name: printing
